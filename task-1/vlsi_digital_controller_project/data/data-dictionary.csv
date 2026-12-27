@@ -1,0 +1,7 @@
+field_name,type,allowed_values,description,units
+case_id,string,TC01-TC16,Unique validation case identifier,N/A
+reset,integer,0 or 1,Active-high reset; 1 forces output low,N/A
+enable,integer,0 or 1,Enables logic evaluation when high,N/A
+input_a,integer,0 or 1,First one-bit data input,N/A
+input_b,integer,0 or 1,Second one-bit data input,N/A
+expected_output,integer,0 or 1,Expected output from specified Boolean function,N/A

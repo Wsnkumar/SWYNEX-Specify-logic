@@ -1,0 +1,5 @@
+case_id,test_type,reset,enable,input_a,input_b,expected_result,observed_result,pass_fail,evidence_or_notes
+TC_NORMAL,Normal,0,1,1,1,1,,,Both inputs high while enabled
+TC_RESET,Reset priority,1,1,1,1,0,,,Reset must force output low
+TC_MISSING,Missing input,0,1,,1,,,,Invalid/missing input must be rejected by validator
+TC_CONSTRAINT,Constraint violation,0,2,1,1,,,,Enable outside allowed binary range

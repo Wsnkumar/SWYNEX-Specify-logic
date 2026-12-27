@@ -1,0 +1,17 @@
+case_id,expected_result,observed_result,status,notes
+TC01,0,0,PASS,Valid binary inputs
+TC02,0,0,PASS,Valid binary inputs
+TC03,0,0,PASS,Valid binary inputs
+TC04,0,0,PASS,Valid binary inputs
+TC05,0,0,PASS,Valid binary inputs
+TC06,0,0,PASS,Valid binary inputs
+TC07,0,0,PASS,Valid binary inputs
+TC08,1,1,PASS,Valid binary inputs
+TC09,0,0,PASS,Valid binary inputs
+TC10,0,0,PASS,Valid binary inputs
+TC11,0,0,PASS,Valid binary inputs
+TC12,0,0,PASS,Valid binary inputs
+TC13,0,0,PASS,Valid binary inputs
+TC14,0,0,PASS,Valid binary inputs
+TC15,0,0,PASS,Valid binary inputs
+TC16,0,0,PASS,Valid binary inputs
